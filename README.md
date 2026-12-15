@@ -2,10 +2,21 @@
 
 ### A Hypothesis-Driven Analysis
 
-**Accepted at ICVGIP 2026**
+[![ICVGIP 2026](https://img.shields.io/badge/ICVGIP_2026-Accepted-brightgreen)](https://icvgip.in/2026/#paper-306)
+![Task](https://img.shields.io/badge/Task-Microscopy%20Super--Resolution-teal)
+[![arXiv](https://img.shields.io/badge/arXiv-Preprint-b31b1b.svg)](https://arxiv.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
+[![Dataset](https://img.shields.io/badge/Dataset-SR--CACO--2-purple.svg)]([https://github.com](https://github.com/sbelharbi/sr-caco-2)/)
+[![Code](https://img.shields.io/badge/Code-GitHub-black.svg?logo=github)](https://github.com/hintonresearchlab/rethinking-classical-priors-microscopy-sr)
 
-**Authors:** Debasish Dutta, Deepjyoti Chetia, and Sanjib Kr. Kalita  
-**Affiliation:** Department of Computer Science, Gauhati University, India
+**Authors:** [Debasish Dutta](https://orcid.org/0000-0003-0315-3873) ·
+[Deepjyoti Chetia](https://orcid.org/0009-0004-7632-3700) ·
+[Sanjib Kr. Kalita](https://orcid.org/0000-0002-0576-3010)
+
+**Affiliation:** [Department of Computer Science Gauhati University](https://gauhati.ac.in/departments/computer-science/)
+
+**Research Lab:** [Hinton Research Lab](https://hintonresearchlab.github.io/)
 
 ---
 
