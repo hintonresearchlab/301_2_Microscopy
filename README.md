@@ -28,6 +28,8 @@ This repository accompanies our hypothesis-driven investigation of the effective
 
 We systematically evaluate whether traditional deconvolution and denoising techniques enhance reconstruction quality or introduce limitations when combined with neural SR architectures.
 
+![methodo pipeline](pipeline_arch.drawio.png)
+
 The experimental analysis focuses on two representative deep SR architectures:
 
 - **SRCNN:** Pre-upsampling convolutional neural network.
