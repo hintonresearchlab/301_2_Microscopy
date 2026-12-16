@@ -4,7 +4,7 @@
 
 [![ICVGIP 2026](https://img.shields.io/badge/ICVGIP_2026-Accepted-brightgreen)](https://icvgip.in/2026/#paper-306)
 ![Task](https://img.shields.io/badge/Task-Microscopy%20Super--Resolution-teal)
-[![arXiv](https://img.shields.io/badge/arXiv-Preprint-b31b1b.svg)](https://arxiv.org/)
+[![arXiv](https://img.shields.io/badge/arXiv-Preprint-b31b1b.svg)](https://arxiv.org/2612.23905)
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![Dataset](https://img.shields.io/badge/Dataset-SR--CACO--2-purple.svg)]([https://github.com](https://github.com/sbelharbi/sr-caco-2)/)
